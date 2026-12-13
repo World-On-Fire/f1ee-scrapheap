@@ -1,4 +1,4 @@
-# Scrapheap
+# Scrapheap Integration
 
 Adds Scrapheap, the town from the Fallout 1 demo, as a world map location. Scrapheap takes the Hub's old square, the Hub takes Necropolis' old square, and Necropolis moves southwest of Lost Hills.
 
