@@ -23,8 +23,8 @@ the existing location-tab art.
 ## Credits
 
 - Uncle Phosgene (NMA): Inspired concept
-- Golbolco: Lead designer and programmer
 - Lexx and the Rotators: Original code
+- Golbolco: Lead designer and programmer
 - Hoglord: Programming assistance for rebuilding the mod in FISSION
 - Nonebit: Playtester
 - Pax Venire: Playtester
